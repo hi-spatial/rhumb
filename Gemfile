@@ -51,7 +51,7 @@ gem "devise", "~> 4.9"
 gem "pundit", "~> 2.3"
 
 # pagination 
-gem 'pagy', '~> 8.0'
+gem 'pagy', '~> 9.4'
 
 # admin panel
 gem "avo", "~> 3.0"
