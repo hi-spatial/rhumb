@@ -54,7 +54,7 @@ gem "pundit", "~> 2.3"
 gem 'pagy', '~> 8.0'
 
 # admin panel
-gem "avo", "~> 3.0"
+gem "avo", "~> 3.26"
 
 # error tracking
 gem "sentry-ruby", "~> 5.0"
